@@ -72,7 +72,7 @@ Interested contributors can comment on the GitHub issue or reach out to us throu
 
 Note: 
 This sprint process aligns with Inji’s community contribution practices.  
-Refer to the Inji Community Contribution Guide for onboarding, contribution standards, and review cycles.
+Refer to the [Inji Community Contribution Guide](https://github.com/inji/inji/wiki/Inji-Community-Contribution-%E2%80%90-Getting-Started-Guide) for onboarding, contribution standards, and review cycles.
 
 ---
 
