@@ -50,7 +50,7 @@ Create an impact, gain visibility, and take a lead in the Inji community.
 ### ✅ Ready to Contribute?
 
 👉 **Start Contributing**  
-Head to our [Getting Started Guide here](https://github.com/inji/inji/wiki/Inji-Community-Sprints#wiki-pages-box) and jump right into your first issue!
+Head to our [Getting Started Guide here](https://github.com/inji/inji/wiki/Inji-Community-Sprints) and jump right into your first issue!
 
 👉 **Not Sure Where to Begin?**  
 No worries! We are here to help.  
