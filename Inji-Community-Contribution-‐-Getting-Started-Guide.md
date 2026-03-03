@@ -29,7 +29,7 @@ Whether you're a coder, designer, researcher, writer, or just curious — here�
 
 ## ✨ How to Get Started
 
-We’ve made contributing to MOSIP smooth & beginner-friendly. Follow these steps to begin:
+We’ve made contributing to Inji smooth & beginner-friendly. Follow these steps to begin:
 
 ### 1️⃣ Open to All
 Everyone is welcome. Basic GitHub familiarity helps — explore open-source fundamentals & get started.
